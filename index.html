@@ -1,106 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <meta name="theme-color" content="#4D295B">
-  <meta name="description" content="عطریات آرام | Aram Perfumes">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4d2858">
+  <meta name="description" content="راه‌های ارتباط با عطریات آرام؛ هرات، محله حاجی عباس، شش‌متری فاطمه‌الزهرا">
   <title>عطریات آرام | Aram Perfumes</title>
+  <link rel="icon" type="image/png" href="aram-perfumes-logo.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-glow glow-one"></div>
-  <div class="page-glow glow-two"></div>
+  <!-- Intro logo split animation: runs on every page load, duration is set in style.css -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-half intro-top"><img src="aram-perfumes-logo.png" alt=""></div>
+    <div class="intro-half intro-bottom"><img src="aram-perfumes-logo.png" alt=""></div>
+  </div>
 
-  <main class="card">
-    <div class="ornament ornament-top">✦</div>
-
-    <section class="brand">
-      <div class="logo-wrap">
-        <img src="logo.png" alt="لوگوی عطریات آرام">
+  <main class="page-shell">
+    <!-- COUNTDOWN BOX: To remove the entire timer later, delete this whole <section id="countdownBox">...</section>. -->
+    <section class="countdown-card" id="countdownBox" aria-live="polite">
+      <div class="countdown-heading">
+        <span class="eyebrow">لحظه‌ای ویژه در راه است</span>
+        <span class="tiny-mark" aria-hidden="true">✦</span>
       </div>
-      <p class="eyebrow">ARAM PERFUMES</p>
+      <div class="timer-grid" id="timerGrid">
+        <div class="time-unit"><strong id="days">--</strong><span>روز</span></div>
+        <div class="time-unit"><strong id="hours">--</strong><span>ساعت</span></div>
+        <div class="time-unit"><strong id="minutes">--</strong><span>دقیقه</span></div>
+        <div class="time-unit"><strong id="seconds">--</strong><span>ثانیه</span></div>
+      </div>
+      <div class="timer-finished" id="timerFinished" hidden>
+        <span class="finished-sparkle" aria-hidden="true">✦</span>
+        <p>شروع زمان چاش</p>
+      </div>
+      <p class="timer-caption" id="timerCaption">تا آغاز لحظه‌ای تازه برای عطریات آرام</p>
+    </section>
+
+    <header class="brand">
+      <div class="logo-frame">
+        <img class="brand-logo" src="aram-perfumes-logo.png" alt="لوگوی عطریات آرام">
+      </div>
+      <p class="brand-kicker">رایحه‌ای برای ماندن در خاطر</p>
       <h1>عطریات آرام</h1>
-      <p class="tagline">عطرِ خاص، انتخابِ ماندگار</p>
-    </section>
+      <p class="brand-en">ARAM PERFUMES</p>
+      <div class="gold-rule"><span>✦</span></div>
+      <p class="intro-text">برای ارتباط، سفارش و آشنایی بیشتر با ما، یکی از راه‌های زیر را انتخاب کنید.</p>
+    </header>
 
-    <div class="gold-line"><span></span></div>
-
-    <section class="actions" aria-label="راه‌های ارتباطی">
-      <a class="action whatsapp" href="https://wa.me/93799464922" target="_blank" rel="noopener">
-        <span class="icon">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.85 11.85 0 0 0 12.07 0C5.52 0 .19 5.33.19 11.88c0 2.09.55 4.13 1.59 5.92L.1 24l6.34-1.66a11.87 11.87 0 0 0 5.63 1.43h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.23-6.15-3.46-8.39ZM12.08 21.75h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.67-.23-.38a9.84 9.84 0 1 1 8.39 4.66Zm5.41-7.39c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.5 1.71.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
-        </span>
-        <span><b>واتساپ</b><small>+93 799 464 922</small></span>
-        <span class="arrow">‹</span>
-      </a>
-
-      <a class="action instagram" href="https://www.instagram.com/aramperfumes.official?igsi=MXFiN2V5YWM2MGI3Yw==" target="_blank" rel="noopener">
-        <span class="icon">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.5" cy="6.7" r="1"></circle></svg>
-        </span>
-        <span><b>اینستاگرام</b><small>Aram Perfumes Official</small></span>
-        <span class="arrow">‹</span>
-      </a>
-
-      <a class="action telegram" href="https://t.me/Mostafa_Aram" target="_blank" rel="noopener">
-        <span class="icon">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 3.3 2.8 10.55c-.92.37-.91.88-.17 1.11l4.83 1.51 1.86 5.8c.23.64.12.9.78.9.51 0 .73-.23 1-.5l2.34-2.27 4.87 3.6c.9.5 1.55.24 1.78-.84l3.19-15.03c.34-1.32-.5-1.92-1.68-1.53ZM8.2 12.82l10.96-6.92c.55-.33 1.05-.15.64.21l-8.9 8.04-.35 3.76-1.48-4.6-.87-.49Z"/></svg>
-        </span>
-        <span><b>تلگرام</b><small>ارتباط مستقیم</small></span>
-        <span class="arrow">‹</span>
-      </a>
-
-      <a class="action phone" href="tel:+93799464922">
-        <span class="icon">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.1 15.1 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.06 21 3 13.94 3 5c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg>
-        </span>
-        <span><b>تماس با ما</b><small>+93 799 464 922</small></span>
-        <span class="arrow">‹</span>
-      </a>
-
-      <button class="action save" id="saveContact" type="button">
-        <span class="icon">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7l-4-4Zm-6 2h4v4h-4V5Zm2 14a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm3-10H5V5h3v4h8v1Z"/></svg>
-        </span>
-        <span><b>ذخیره مخاطب</b><small>عطریات آرام در مخاطبین شما</small></span>
-        <span class="arrow">‹</span>
-      </button>
-    </section>
-
-    <section class="extra-links">
-      <a href="https://t.me/AramPerfumes" target="_blank" rel="noopener">
-        <span>✦</span> کانال تلگرام
-      </a>
-      <a href="https://t.me/Aram_Perfumes" target="_blank" rel="noopener">
-        <span>✦</span> خدمات پشتیبانی
-      </a>
-      <a href="https://maps.app.goo.gl/1rrz3ZYBF5RwWmhR8?g_st=atm" target="_blank" rel="noopener">
-        <span>⌖</span> لوکیشن فروشگاه
-      </a>
-    </section>
-
-    <section class="address">
-      <div class="address-icon">⌖</div>
-      <div>
-        <b>آدرس عطریات آرام</b>
-        <p>هرات، بازارچه شش‌متری محله حاجی عباس، بین کوچه ۸ و ۹</p>
+    <section class="contact-panel" aria-label="راه‌های ارتباطی">
+      <h2><span class="heading-icon" aria-hidden="true">✧</span> با ما در ارتباط باشید</h2>
+      <div class="social-grid">
+        <a class="social-button instagram" href="https://www.instagram.com/aramperfumes.official?igsi=MXFiN2V5YWM2MGI3Yw==" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="dot" cx="17.7" cy="6.7" r="1"/></svg>
+          </span><span>اینستاگرام</span><span class="button-arrow">↗</span>
+        </a>
+        <a class="social-button telegram" href="https://t.me/Mostafa_Aram" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M21.4 4.2 18.2 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.4 13.6.5 12.1c-1.1-.3-1.1-1.1.2-1.6L19.8 3c.9-.3 1.8.2 1.6 1.2Z"/></svg>
+          </span><span>تلگرام شخصی</span><span class="button-arrow">↗</span>
+        </a>
+        <a class="social-button whatsapp" href="https://wa.me/93799464922" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20.3l1.3-4.7a8.5 8.5 0 1 1 16.2-3.9Z"/><path d="M8.5 7.7c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.8 1.9c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.6 1 1.4 1.8 2.5 2.4.3.2.5.2.7-.1l.9-1c.2-.2.4-.2.7-.1l1.8.9c.3.1.4.3.4.5 0 .4-.2 1.2-.7 1.6-.5.5-1.2.8-2 .7-1.1-.1-2.5-.7-4.1-2.1-1.4-1.2-2.3-2.7-2.6-3.7-.3-1 .1-2 .6-2.9Z"/></svg>
+          </span><span>واتساپ</span><span class="button-arrow">↗</span>
+        </a>
       </div>
+
+      <div class="quick-links">
+        <a class="quick-link" href="https://t.me/AramPerfumes" target="_blank" rel="noopener noreferrer"><span class="quick-symbol">◈</span><span>کانال تلگرام</span><span class="external">↗</span></a>
+        <a class="quick-link" href="https://t.me/Aram_perfumes" target="_blank" rel="noopener noreferrer"><span class="quick-symbol">♙</span><span>ارتباط با ادمین</span><span class="external">↗</span></a>
+        <a class="quick-link" href="https://maps.app.goo.gl/1rrz3ZYBF5RwWmhR8?g_st=atm" target="_blank" rel="noopener noreferrer"><span class="quick-symbol">⌖</span><span>موقعیت فروشگاه</span><span class="external">↗</span></a>
+        <a class="quick-link" href="tel:+93799464922"><span class="quick-symbol">✆</span><span>شماره تماس</span><span class="external">↗</span></a>
+      </div>
+
+      <div class="address-card">
+        <div class="address-top"><span class="address-pin">⌖</span><span>آدرس ما</span></div>
+        <p>هرات، محله حاجی عباس، شش‌متری فاطمه‌الزهرا</p>
+        <a href="https://maps.app.goo.gl/1rrz3ZYBF5RwWmhR8?g_st=atm" target="_blank" rel="noopener noreferrer" class="map-link">مشاهده روی نقشه <span>↗</span></a>
+      </div>
+      <button class="save-contact" id="saveContact" type="button">
+        <span aria-hidden="true">＋</span> ذخیره مخاطب در گوشی
+      </button>
+      <p class="save-note" id="saveNote" role="status"></p>
     </section>
 
-    <div class="second-phone">
-      شماره تماس دوم:
-      <a href="tel:+93728028093">+93 728 028 093</a>
-    </div>
-
-    <footer>
-      <span>ARAM PERFUMES</span>
-      <i>✦</i>
-      <span>HERAT • AFGHANISTAN</span>
+    <footer class="footer">
+      <div class="footer-mark">A<span>✦</span>P</div>
+      <p>عطریات آرام؛ امضای رایحه شما</p>
+      <span class="copyright">© <span id="year"></span> ARAM PERFUMES</span>
     </footer>
   </main>
-
-  <div class="toast" id="toast">مخاطب آماده ذخیره است.</div>
   <script src="script.js"></script>
 </body>
 </html>
